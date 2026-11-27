@@ -9,7 +9,7 @@ services:
     ports: ["8080:8080"]
     volumes:
       - ./haproxy.cfg:/usr/local/etc/haproxy/haproxy.cfg:ro
-    depends_on: [web-a, web-b]
+    depends_on: [web-a, web-b, web-c]
     restart: unless-stopped
 
   web-a:
@@ -31,6 +31,18 @@ services:
     environment:
       <<: *webenv
       ZONE: b
+    volumes: *webvol
+    secrets: [app_db_password]
+    depends_on:
+      db-primary: { condition: service_healthy }
+    restart: unless-stopped
+
+  # Task 2: a third zone, so that losing ANY one zone still leaves 2 servers
+  web-c:
+    image: lab14ha-web
+    environment:
+      <<: *webenv
+      ZONE: c
     volumes: *webvol
     secrets: [app_db_password]
     depends_on:

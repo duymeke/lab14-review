@@ -1,0 +1,12 @@
+$ docker compose up -d && docker compose restart lb
+ Container lab14ha-web-c-1 Creating 
+ Container lab14ha-web-c-1 Created 
+ Container lab14ha-web-c-1 Starting 
+ Container lab14ha-lb-1 Started 
+$ for i in $(seq 6); do curl -s localhost:8080/; done
+zone=a db=ok host=db-primary rows=218 checked 10:56:36
+zone=b db=ok host=db-primary rows=218 checked 10:56:36
+zone=c db=ok host=db-primary rows=218 checked 10:56:36
+zone=a db=ok host=db-primary rows=218 checked 10:56:36
+zone=b db=ok host=db-primary rows=218 checked 10:56:36
+zone=c db=ok host=db-primary rows=218 checked 10:56:36
