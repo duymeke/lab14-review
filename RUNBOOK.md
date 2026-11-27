@@ -6,7 +6,7 @@ Nobody needs to "call Aidar". Every command below can be run by whoever is on ca
 
 ```
 users ─► lb (HAProxy :8080) ─► web-a | web-b | web-c ─► config/db_host ─► db-primary ──stream──► db-replica
-                                        writer ───────────┘       
+                                        writer ───────────┘                 backup (pg_dump every 2 min → backups/)
 ```
 
 * The app reads `config/db_host` and `secrets/app_db_password.txt` **on every request**.
@@ -60,6 +60,7 @@ Start it in a separate terminal and leave it running:
 docker compose exec db-replica psql -U postgres -tAc "select pg_is_in_recovery()"     # f  (it is primary)
 curl -s localhost:8080/                                                                   # db=ok host=db-replica
 docker compose ps db-primary                                                              # not running (fenced)
+docker compose logs backup --tail 1                                                       # host=db-replica (backups follow the primary)
 ```
 
 ## 2. A zone (web container) fails
@@ -68,7 +69,26 @@ Nothing to do: HAProxy health checks (1 s, fall 2) remove it, `retries 3` + `opt
 resend in-flight requests. Two zones remain, which carry the peak (static stability).
 Bring it back: `docker compose up -d`. Check: `for i in 1 2 3; do curl -s localhost:8080/; done` shows a, b, c.
 
-## 3. Password rotation (no restart of the web tier)
+## 3. Data deleted / corrupted (`DELETE FROM notes;`)
+
+Failover does **not** help (the replica deletes it too). Restore from `backups/`:
+
+```bash
+T=$(date -u +%T); echo "DELETE noticed at $T UTC"
+docker compose stop backup                      # don't rotate the good dumps away
+F=$(ls -1t backups/app-*.dump | head -1); echo "$F"
+docker compose exec -T db-primary createdb -U postgres app_restored
+docker compose exec -T db-primary pg_restore -U postgres -d app_restored < "$F"     # keep owners: app must own notes
+docker compose exec -T db-primary psql -U postgres -c \
+ "select pg_terminate_backend(pid) from pg_stat_activity where datname in ('app','app_restored') and pid<>pg_backend_pid()" \
+ -c "alter database app rename to app_broken" -c "alter database app_restored rename to app"
+docker compose start backup
+```
+
+Check: `curl -s localhost:8080/` shows `rows=` back near the pre-delete count; `app_broken` still holds
+the rows written **after** the DELETE (merge them if needed, then drop it).
+
+## 4. Password rotation (no restart of the web tier)
 
 ```bash
 NEW=$(openssl rand -hex 16)
@@ -79,6 +99,6 @@ docker compose restart writer                                # the writer only r
 ```
 Replicator: also `ALTER SYSTEM SET primary_conninfo` on the replica + `pg_reload_conf()` (its password is stored there).
 
-## 4. Security audit
+## 5. Security audit
 
 `./audit.sh` — exit 0 = all PASS. Run it after every change to `compose*.yaml` and before every push.
