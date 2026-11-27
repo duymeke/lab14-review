@@ -1,3 +1,4 @@
 secrets/
 backups/
 .env
+compose.override.yaml

@@ -1,0 +1,90 @@
+15:54:08.827 zone=a db=ok host=db-primary rows=94 checked 10:54:08
+15:54:09.048 zone=b db=ok host=db-primary rows=95 checked 10:54:09
+15:54:09.269 zone=a db=ok host=db-primary rows=95 checked 10:54:09
+15:54:09.490 zone=b db=ok host=db-primary rows=95 checked 10:54:09
+15:54:09.709 zone=a db=ok host=db-primary rows=95 checked 10:54:09
+15:54:09.931 zone=b db=ok host=db-primary rows=95 checked 10:54:09
+15:54:10.153 zone=a db=ok host=db-primary rows=96 checked 10:54:10
+15:54:10.374 zone=b db=ok host=db-primary rows=96 checked 10:54:10
+15:54:10.595 zone=a db=ok host=db-primary rows=96 checked 10:54:10
+15:54:10.821 zone=b db=ok host=db-primary rows=96 checked 10:54:10
+15:54:11.043 zone=a db=ok host=db-primary rows=97 checked 10:54:11
+15:54:11.269 zone=b db=ok host=db-primary rows=97 checked 10:54:11
+15:54:11.491 zone=a db=ok host=db-primary rows=97 checked 10:54:11
+15:54:11.717 zone=b db=ok host=db-primary rows=97 checked 10:54:11
+15:54:11.942 zone=a db=ok host=db-primary rows=98 checked 10:54:11
+15:54:12.181 FAIL http=000
+15:54:14.398 zone=a db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:14
+15:54:14.616 zone=b db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:14
+15:54:14.833 zone=a db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:14
+15:54:15.048 zone=b db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:15
+15:54:15.264 zone=a db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:15
+15:54:15.481 zone=b db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:15
+15:54:15.696 zone=a db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:15
+15:54:15.912 zone=b db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:15
+15:54:16.128 zone=a db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:16
+15:54:16.344 zone=b db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:16
+15:54:16.562 zone=a db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:16
+15:54:16.776 zone=b db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:16
+15:54:16.989 zone=a db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:16
+15:54:17.203 zone=b db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:17
+15:54:17.423 zone=a db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:17
+15:54:17.639 zone=b db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:17
+15:54:17.856 zone=a db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:17
+15:54:18.070 zone=b db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:18
+15:54:18.285 zone=a db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:18
+15:54:18.500 zone=b db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:18
+15:54:18.714 zone=a db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:18
+15:54:18.928 zone=b db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:18
+15:54:19.146 zone=a db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:19
+15:54:19.365 zone=b db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:19
+15:54:19.584 zone=a db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:19
+15:54:19.798 zone=b db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:19
+15:54:20.013 zone=a db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:20
+15:54:20.228 zone=b db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:20
+15:54:20.443 zone=a db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:20
+15:54:20.658 zone=b db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:20
+15:54:20.876 zone=a db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:20
+15:54:21.092 zone=b db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:21
+15:54:21.307 zone=a db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:21
+15:54:21.527 zone=b db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:21
+15:54:21.743 zone=a db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:21
+15:54:21.958 zone=b db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:21
+15:54:22.174 zone=a db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:54:22
+15:54:22.389 zone=a db=ok host=db-primary rows=99 checked 10:54:23
+15:54:23.615 zone=a db=ok host=db-primary rows=100 checked 10:54:24
+15:54:24.841 zone=a db=ok host=db-primary rows=101 checked 10:54:25
+15:54:26.071 zone=a db=ok host=db-primary rows=102 checked 10:54:26
+15:54:26.294 zone=a db=ok host=db-primary rows=102 checked 10:54:26
+15:54:26.517 zone=a db=ok host=db-primary rows=102 checked 10:54:26
+15:54:26.738 zone=a db=ok host=db-primary rows=102 checked 10:54:26
+15:54:26.964 zone=a db=ok host=db-primary rows=102 checked 10:54:26
+15:54:27.187 zone=a db=ok host=db-primary rows=103 checked 10:54:27
+15:54:27.409 zone=a db=ok host=db-primary rows=103 checked 10:54:27
+15:54:27.633 zone=a db=ok host=db-primary rows=103 checked 10:54:27
+15:54:27.857 zone=a db=ok host=db-primary rows=103 checked 10:54:27
+15:54:28.080 zone=a db=ok host=db-primary rows=104 checked 10:54:28
+15:54:28.304 zone=b db=ok host=db-primary rows=104 checked 10:54:28
+15:54:28.526 zone=a db=ok host=db-primary rows=104 checked 10:54:28
+15:54:28.749 zone=b db=ok host=db-primary rows=104 checked 10:54:28
+15:54:28.986 zone=a db=ok host=db-primary rows=105 checked 10:54:29
+15:54:29.216 zone=b db=ok host=db-primary rows=105 checked 10:54:29
+15:54:29.443 zone=a db=ok host=db-primary rows=105 checked 10:54:29
+15:54:29.668 zone=b db=ok host=db-primary rows=105 checked 10:54:29
+15:54:29.890 zone=a db=ok host=db-primary rows=105 checked 10:54:29
+15:54:30.113 zone=b db=ok host=db-primary rows=106 checked 10:54:30
+15:54:30.337 zone=a db=ok host=db-primary rows=106 checked 10:54:30
+15:54:30.559 zone=b db=ok host=db-primary rows=106 checked 10:54:30
+15:54:30.781 zone=a db=ok host=db-primary rows=106 checked 10:54:30
+15:54:31.010 zone=b db=ok host=db-primary rows=107 checked 10:54:31
+15:54:31.232 zone=a db=ok host=db-primary rows=107 checked 10:54:31
+15:54:31.458 zone=b db=ok host=db-primary rows=107 checked 10:54:31
+15:54:31.685 zone=a db=ok host=db-primary rows=107 checked 10:54:31
+15:54:31.913 zone=b db=ok host=db-primary rows=107 checked 10:54:31
+15:54:32.137 zone=a db=ok host=db-primary rows=108 checked 10:54:32
+15:54:32.361 zone=b db=ok host=db-primary rows=108 checked 10:54:32
+15:54:32.586 zone=a db=ok host=db-primary rows=108 checked 10:54:32
+15:54:32.808 zone=b db=ok host=db-primary rows=108 checked 10:54:32
+15:54:33.036 zone=a db=ok host=db-primary rows=109 checked 10:54:33
+---
+requests=88 failed=1 (first 15:54:12.181, last 15:54:12.181) db_down=37 (first 15:54:14.398, last 15:54:22.174)

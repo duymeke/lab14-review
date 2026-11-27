@@ -1,0 +1,10 @@
+$ echo "APP_DB_PASSWORD=$(cat secrets/app_db_password.txt)" > .env
+$ git init -b main && git add -A && git add -f secrets/ && git commit -m "working config"
+0d0437c working config
+$ docker compose up -d
+ Container lab14ha-db-primary-1 Recreate 
+ Container lab14ha-db-primary-1 Recreated 
+ Container lab14ha-web-b-1 Recreate 
+ Container lab14ha-web-b-1 Recreated 
+ Container lab14ha-db-primary-1 Started 
+ Container lab14ha-web-b-1 Started 

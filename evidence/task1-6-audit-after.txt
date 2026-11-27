@@ -1,0 +1,14 @@
+$ ./audit.sh; echo "exit=$?"
+PASS db-primary publishes no port
+PASS db-replica publishes no port
+PASS nothing listens on host port 5432
+PASS no PASSWORD= in any container's environment
+PASS no .env file with a password in the project
+PASS no compose.override.yaml (silently merged into compose.yaml)
+PASS web-a does not run as root
+PASS web-b does not run as root
+PASS writer does not run as root
+PASS nothing under secrets/ or .env is tracked by git
+PASS .env and secrets/ never appear in git log --all
+PASS secrets/, backups/ and .env are git-ignored
+exit=0

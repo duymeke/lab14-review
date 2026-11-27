@@ -1,0 +1,14 @@
+$ ./audit.sh; echo "exit=$?"
+FAIL db-primary publishes no port (got: {"5432/tcp":[{"HostIp":"","HostPort":"5432"}]})
+PASS db-replica publishes no port
+FAIL nothing listens on host port 5432 (got: open)
+FAIL no PASSWORD= in any container's environment (got: 1)
+FAIL no .env file with a password in the project (got: 1)
+FAIL no compose.override.yaml (silently merged into compose.yaml) (got: present)
+PASS web-a does not run as root
+FAIL web-b does not run as root (got: 0)
+PASS writer does not run as root
+FAIL nothing under secrets/ or .env is tracked by git (got: 3)
+FAIL .env and secrets/ never appear in git log --all (got: 1)
+PASS secrets/, backups/ and .env are git-ignored
+exit=1

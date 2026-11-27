@@ -1,0 +1,10 @@
+$ rm compose.override.yaml .env && docker compose up -d
+15:54:11
+ Container lab14ha-db-primary-1 Recreate 
+ Container lab14ha-db-primary-1 Recreated 
+ Container lab14ha-web-b-1 Recreate 
+ Container lab14ha-web-b-1 Recreated 
+ Container lab14ha-db-primary-1 Started 
+ Container lab14ha-web-b-1 Started 
+15:54:25
+requests=88 failed=1 (first 15:54:12.181, last 15:54:12.181) db_down=37 (first 15:54:14.398, last 15:54:22.174)

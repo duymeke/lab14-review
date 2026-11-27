@@ -1,0 +1,64 @@
+## F1: DB reachable from outside the region (published port)
+$ docker compose ps --format '{{.Service}}\t{{.Ports}}' | grep db-
+db-primary	0.0.0.0:5432->5432/tcp
+db-replica	
+
+$ docker inspect $(docker compose ps -q db-primary) --format '{{json .HostConfig.PortBindings}}'
+{"5432/tcp":[{"HostIp":"","HostPort":"5432"}]}
+
+$ docker compose config | grep -B2 -A6 'published: "5432"'
+      - mode: ingress
+        target: 5432
+        published: "5432"
+        protocol: tcp
+  db-replica:
+    entrypoint:
+      - bash
+      - /replica-entrypoint.sh
+    image: postgres:16
+
+$ PGPASSWORD=$(cut -d= -f2 .env) psql -h 127.0.0.1 -U app -d app -tAc 'select current_user, inet_server_port(), count(*) from notes'
+app|5432|72
+
+## F2: password in a container environment (plain text, visible to anyone with docker inspect)
+$ docker inspect $(docker compose ps -q) --format '{{.Name}} {{json .Config.Env}}' | grep -o '^/[^ ]*\|"[A-Z_]*PASSWORD[^"]*"' | paste - - 2>/dev/null | grep PASSWORD=
+/lab14ha-web-b-1	"DB_PASSWORD=00c9…(redacted)"
+
+$ docker inspect $(docker compose ps -q web-b) --format '{{json .Config.Env}}' | tr ',' '\n' | grep 'PASSWORD=' | sed -E 's/(=.{4}).*/\1…(redacted in report)"/'
+"DB_PASSWORD=00c9…(redacted in report)"
+
+## F3: web-b runs as root
+$ for s in web-a web-b writer; do echo "$s uid=$(docker compose exec -T $s id -u)"; done
+web-a uid=10001
+web-b uid=0
+writer uid=10001
+
+$ docker compose exec -T web-b sh -c 'id; touch /app/pwned && ls -l /app/pwned && rm /app/pwned'
+uid=0(root) gid=0(root) groups=0(root)
+-rw-rw-rw- 1 root root 0 Nov 27 10:53 /app/pwned
+
+## F4: secrets committed to Git
+$ git ls-files -- secrets .env
+secrets/app_db_password.txt
+secrets/postgres_password.txt
+secrets/replicator_password.txt
+
+$ git log --all --oneline -- .env secrets/
+0d0437c working config
+
+$ git show HEAD:secrets/app_db_password.txt | sed -E 's/^(.{4}).*/\1…(redacted)/'
+00c9…(redacted)
+
+## F5: plain-text password in .env on disk (feeds the override)
+$ ls -l .env && sed -E 's/=(.{4}).*/=\1…(redacted)/' .env
+-rw-r--r-- 1 root root 49 Nov 27 15:53 .env
+APP_DB_PASSWORD=00c9…(redacted)
+
+## F6: the override is merged silently (nobody noticed)
+$ ls compose*.yaml && docker compose config --format json | python3 -c 'import json,sys;c=json.load(sys.stdin)["services"];print("db-primary ports:",c["db-primary"].get("ports"));print("web-b user:",c["web-b"].get("user"))'
+compose.override.yaml
+compose.yaml
+db-primary ports: [{'mode': 'ingress', 'target': 5432, 'published': '5432', 'protocol': 'tcp'}]
+web-b user: root
+
+## F7 (AWS-only): instance metadata / IMDSv1 - no equivalent in the Compose region

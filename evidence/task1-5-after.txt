@@ -1,0 +1,19 @@
+## old passwords from the leaked commit no longer work
+$ PGPASSWORD=<app password from git show HEAD:secrets/app_db_password.txt> psql -h db-primary -U app
+FATAL:  password authentication failed for user "app"
+$ PGPASSWORD=<replicator password from git show HEAD:secrets/replicator_password.txt> psql -h db-primary -U replicator
+FATAL:  password authentication failed for user "replicator"
+$ PGPASSWORD=<postgres password from git show HEAD:secrets/postgres_password.txt> psql -h db-primary -U postgres
+FATAL:  password authentication failed for user "postgres"
+
+## page after all rotations
+zone=b db=ok host=db-primary rows=200 checked 10:56:18
+zone=a db=ok host=db-primary rows=200 checked 10:56:18
+$ rm -rf .git   # history with the old passwords is never pushed
+$ cat .gitignore
+secrets/
+backups/
+.env
+compose.override.yaml
+$ git init -b main lab14-review (fresh history; secrets ignored before the first commit)
+0
