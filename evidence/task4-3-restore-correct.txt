@@ -1,0 +1,17 @@
+## FINDING: the newest dump (11:13:27) was taken AFTER the DELETE (backup kept running during 'stop' grace period) -> restore the one before it
+ Container lab14ha-backup-1 Stopped 
+11:13:53 $ restore backups/app-20261127T111127Z.dump into app_restored
+restored rows: 600|600|2026-11-27 11:11:26.596551+00
+11:13:53 renamed app -> app_after_delete (rows written after the DELETE, kept for merging), app_restored -> app
+11:13:53.717 first page with the pre-DELETE data back: zone=b db=ok host=db-primary rows=600 checked 11:13:53
+RTO DELETE (11:13:03.473) -> correct data visible: 50.2 s
+rows before DELETE: 696, rows of those after restore: 600, lost: 96
+merge the rows written after the DELETE (ids > 696, in app_after_delete + app_broken):
+app_broken|31|697|727
+app_after_delete|42|697|738
+ Container lab14ha-backup-1 Started 
+$ time docker compose stop backup   (after the fix)
+$ time docker compose stop backup   (after the fix)
+ Container lab14ha-backup-1 Stopped 
+took 0.2 s (before the fix: ~10 s)
+11:14:34 stopping

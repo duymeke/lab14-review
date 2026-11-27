@@ -1,0 +1,19 @@
+EXPECTED: RPO = rows written between the newest dump and the DELETE (<=120 at 1 row/s), RTO 1-2 min (human steps)
+rows before DELETE: 696 (max id 696)
+$ psql -c 'DELETE FROM notes;'   at 11:13:03.473 UTC
+DELETE 696
+rows after DELETE: 0; on the replica: 1
+11:13:23 $ docker compose stop backup
+ Container lab14ha-backup-1 Stopped 
+newest dump: backups/app-20261127T111327Z.dump
+11:13:34 $ createdb app_restored && pg_restore -d app_restored < backups/app-20261127T111327Z.dump
+restored rows: 24|720|2026-11-27 11:13:26.792518+00
+11:13:34 $ terminate sessions; rename app -> app_broken, app_restored -> app
+ count 
+-------
+     1
+(1 row)
+
+ Container lab14ha-backup-1 Started 
+11:13:35.111 first page with the data back: zone=a db=ok host=db-primary rows=24 checked 11:13:35
+RTO DELETE->data visible: 31.6 s

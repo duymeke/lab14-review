@@ -1,0 +1,7 @@
+## Does the handout's pg_restore --no-owner work for the app?
+$ pg_dump -Fc app > backups/manual.dump; createdb app_test; pg_restore --no-owner -d app_test < backups/manual.dump
+$ psql -d app_test -c "\dt notes"  (owner)
+postgres
+$ as app: INSERT INTO notes ...
+ERROR:  permission denied for table notes
+=> with --no-owner the restored table belongs to postgres and the app cannot write: restore WITHOUT --no-owner (role app exists in the cluster).

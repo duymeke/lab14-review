@@ -1,0 +1,7 @@
+$ COPY rows id>696 from app_broken and id>727 from app_after_delete into app; setval(notes_id_seq)
+COPY 42
+1738
+app now: 653|738
+dropped app_broken, app_after_delete
+11:14:05.867 written id=1739
+11:14:06.868 written id=1740
