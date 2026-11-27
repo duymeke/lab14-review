@@ -1,0 +1,1 @@
+EXPECTED (both runs): RTO ~4-6 s (3 checks x ~1 s + promote + repoint), RPO 0-1 rows (async, lag ~ms), users: a few s of db=DOWN, 0 failed HTTP

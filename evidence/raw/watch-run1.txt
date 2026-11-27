@@ -1,0 +1,184 @@
+15:58:50.076 zone=a db=ok host=db-primary rows=26 checked 10:58:50
+15:58:50.306 zone=b db=ok host=db-primary rows=26 checked 10:58:50
+15:58:50.526 zone=c db=ok host=db-primary rows=27 checked 10:58:50
+15:58:50.747 zone=a db=ok host=db-primary rows=27 checked 10:58:50
+15:58:50.966 zone=b db=ok host=db-primary rows=27 checked 10:58:50
+15:58:51.184 zone=c db=ok host=db-primary rows=27 checked 10:58:51
+15:58:51.404 zone=a db=ok host=db-primary rows=27 checked 10:58:51
+15:58:51.625 zone=b db=ok host=db-primary rows=28 checked 10:58:51
+15:58:51.845 zone=c db=ok host=db-primary rows=28 checked 10:58:51
+15:58:52.068 zone=a db=ok host=db-primary rows=28 checked 10:58:52
+15:58:52.288 zone=b db=ok host=db-primary rows=28 checked 10:58:52
+15:58:52.508 zone=c db=ok host=db-primary rows=29 checked 10:58:52
+15:58:52.727 zone=a db=ok host=db-primary rows=29 checked 10:58:52
+15:58:52.948 zone=b db=ok host=db-primary rows=29 checked 10:58:52
+15:58:53.169 zone=c db=ok host=db-primary rows=29 checked 10:58:53
+15:58:53.388 zone=a db=ok host=db-primary rows=29 checked 10:58:53
+15:58:53.608 zone=b db=ok host=db-primary rows=30 checked 10:58:53
+15:58:53.826 zone=c db=ok host=db-primary rows=30 checked 10:58:53
+15:58:54.046 zone=a db=ok host=db-primary rows=30 checked 10:58:54
+15:58:54.266 zone=b db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:58:54
+15:58:54.483 zone=c db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:58:54
+15:58:54.698 zone=a db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:58:54
+15:58:54.915 zone=b db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:58:54
+15:58:55.131 zone=c db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:58:55
+15:58:55.345 zone=a db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:58:55
+15:58:55.559 zone=b db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:58:55
+15:58:55.772 zone=c db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:58:55
+15:58:55.986 zone=a db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:58:55
+15:58:56.198 zone=b db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:58:56
+15:58:56.411 zone=c db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:58:56
+15:58:56.624 zone=a db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:58:56
+15:58:56.839 zone=b db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:58:56
+15:58:57.058 zone=c db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:58:57
+15:58:57.282 zone=a db=DOWN host=db-primary (could not translate host name "db-primary" to address: Name or service not known) checked 10:58:57
+15:58:57.499 zone=c db=ok host=db-replica rows=31 checked 10:58:57
+15:58:57.718 zone=a db=ok host=db-replica rows=31 checked 10:58:57
+15:58:57.938 zone=b db=ok host=db-replica rows=31 checked 10:58:57
+15:58:58.157 zone=c db=ok host=db-replica rows=31 checked 10:58:58
+15:58:58.380 zone=a db=ok host=db-replica rows=31 checked 10:58:58
+15:58:58.606 zone=b db=ok host=db-replica rows=32 checked 10:58:58
+15:58:58.834 zone=c db=ok host=db-replica rows=32 checked 10:58:58
+15:58:59.054 zone=a db=ok host=db-replica rows=32 checked 10:58:59
+15:58:59.273 zone=b db=ok host=db-replica rows=32 checked 10:58:59
+15:58:59.498 zone=c db=ok host=db-replica rows=33 checked 10:58:59
+15:58:59.718 zone=a db=ok host=db-replica rows=33 checked 10:58:59
+15:58:59.940 zone=b db=ok host=db-replica rows=33 checked 10:58:59
+15:59:00.163 zone=c db=ok host=db-replica rows=33 checked 10:59:00
+15:59:00.389 zone=a db=ok host=db-replica rows=33 checked 10:59:00
+15:59:00.610 zone=b db=ok host=db-replica rows=34 checked 10:59:00
+15:59:00.832 zone=c db=ok host=db-replica rows=34 checked 10:59:00
+15:59:01.059 zone=a db=ok host=db-replica rows=34 checked 10:59:01
+15:59:01.284 zone=b db=ok host=db-replica rows=34 checked 10:59:01
+15:59:01.508 zone=c db=ok host=db-replica rows=35 checked 10:59:01
+15:59:01.728 zone=a db=ok host=db-replica rows=35 checked 10:59:01
+15:59:01.949 zone=b db=ok host=db-replica rows=35 checked 10:59:01
+15:59:02.169 zone=c db=ok host=db-replica rows=35 checked 10:59:02
+15:59:02.388 zone=a db=ok host=db-replica rows=35 checked 10:59:02
+15:59:02.608 zone=b db=ok host=db-replica rows=36 checked 10:59:02
+15:59:02.830 zone=c db=ok host=db-replica rows=36 checked 10:59:02
+15:59:03.050 zone=a db=ok host=db-replica rows=36 checked 10:59:03
+15:59:03.270 zone=b db=ok host=db-replica rows=36 checked 10:59:03
+15:59:03.490 zone=c db=ok host=db-replica rows=37 checked 10:59:03
+15:59:03.709 zone=a db=ok host=db-replica rows=37 checked 10:59:03
+15:59:03.929 zone=b db=ok host=db-replica rows=37 checked 10:59:03
+15:59:04.148 zone=c db=ok host=db-replica rows=37 checked 10:59:04
+15:59:04.367 zone=a db=ok host=db-replica rows=37 checked 10:59:04
+15:59:04.587 zone=b db=ok host=db-replica rows=38 checked 10:59:04
+15:59:04.806 zone=c db=ok host=db-replica rows=38 checked 10:59:04
+15:59:05.025 zone=a db=ok host=db-replica rows=38 checked 10:59:05
+15:59:05.244 zone=b db=ok host=db-replica rows=38 checked 10:59:05
+15:59:05.463 zone=c db=ok host=db-replica rows=38 checked 10:59:05
+15:59:05.683 zone=a db=ok host=db-replica rows=39 checked 10:59:05
+15:59:05.902 zone=b db=ok host=db-replica rows=39 checked 10:59:05
+15:59:06.121 zone=c db=ok host=db-replica rows=39 checked 10:59:06
+15:59:06.343 zone=a db=ok host=db-replica rows=39 checked 10:59:06
+15:59:06.563 zone=b db=ok host=db-replica rows=40 checked 10:59:06
+15:59:06.784 zone=c db=ok host=db-replica rows=40 checked 10:59:06
+15:59:07.004 zone=a db=ok host=db-replica rows=40 checked 10:59:07
+15:59:07.224 zone=b db=ok host=db-replica rows=40 checked 10:59:07
+15:59:07.445 zone=c db=ok host=db-replica rows=40 checked 10:59:07
+15:59:07.666 zone=a db=ok host=db-replica rows=41 checked 10:59:07
+15:59:07.887 zone=b db=ok host=db-replica rows=41 checked 10:59:07
+15:59:08.110 zone=c db=ok host=db-replica rows=41 checked 10:59:08
+15:59:08.332 zone=a db=ok host=db-replica rows=41 checked 10:59:08
+15:59:08.553 zone=b db=ok host=db-replica rows=42 checked 10:59:08
+15:59:08.774 zone=c db=ok host=db-replica rows=42 checked 10:59:08
+15:59:08.996 zone=a db=ok host=db-replica rows=42 checked 10:59:09
+15:59:09.234 zone=b db=ok host=db-replica rows=42 checked 10:59:09
+15:59:09.456 zone=c db=ok host=db-replica rows=42 checked 10:59:09
+15:59:09.676 zone=a db=ok host=db-replica rows=43 checked 10:59:09
+15:59:09.901 zone=b db=ok host=db-replica rows=43 checked 10:59:09
+15:59:10.122 zone=c db=ok host=db-replica rows=43 checked 10:59:10
+15:59:10.345 zone=a db=ok host=db-replica rows=43 checked 10:59:10
+15:59:10.566 zone=b db=ok host=db-replica rows=44 checked 10:59:10
+15:59:10.797 zone=c db=ok host=db-replica rows=44 checked 10:59:10
+15:59:11.021 zone=a db=ok host=db-replica rows=44 checked 10:59:11
+15:59:11.245 zone=b db=ok host=db-replica rows=44 checked 10:59:11
+15:59:11.469 zone=c db=ok host=db-replica rows=44 checked 10:59:11
+15:59:11.692 zone=a db=ok host=db-replica rows=45 checked 10:59:11
+15:59:11.911 zone=b db=ok host=db-replica rows=45 checked 10:59:11
+15:59:12.133 zone=c db=ok host=db-replica rows=45 checked 10:59:12
+15:59:12.355 zone=a db=ok host=db-replica rows=45 checked 10:59:12
+15:59:12.577 zone=b db=ok host=db-replica rows=46 checked 10:59:12
+15:59:12.797 zone=c db=ok host=db-replica rows=46 checked 10:59:12
+15:59:13.019 zone=a db=ok host=db-replica rows=46 checked 10:59:13
+15:59:13.243 zone=b db=ok host=db-replica rows=46 checked 10:59:13
+15:59:13.465 zone=c db=ok host=db-replica rows=46 checked 10:59:13
+15:59:13.686 zone=a db=ok host=db-replica rows=47 checked 10:59:13
+15:59:13.906 zone=b db=ok host=db-replica rows=47 checked 10:59:13
+15:59:14.130 zone=c db=ok host=db-replica rows=47 checked 10:59:14
+15:59:14.356 zone=a db=ok host=db-replica rows=47 checked 10:59:14
+15:59:14.578 zone=b db=ok host=db-replica rows=48 checked 10:59:14
+15:59:14.798 zone=c db=ok host=db-replica rows=48 checked 10:59:14
+15:59:15.022 zone=a db=ok host=db-replica rows=48 checked 10:59:15
+15:59:15.247 zone=b db=ok host=db-replica rows=48 checked 10:59:15
+15:59:15.473 zone=c db=ok host=db-replica rows=48 checked 10:59:15
+15:59:15.695 zone=a db=ok host=db-replica rows=49 checked 10:59:15
+15:59:15.917 zone=b db=ok host=db-replica rows=49 checked 10:59:15
+15:59:16.141 zone=c db=ok host=db-replica rows=49 checked 10:59:16
+15:59:16.362 zone=a db=ok host=db-replica rows=49 checked 10:59:16
+15:59:16.583 zone=b db=ok host=db-replica rows=50 checked 10:59:16
+15:59:16.805 zone=c db=ok host=db-replica rows=50 checked 10:59:16
+15:59:17.026 zone=a db=ok host=db-replica rows=50 checked 10:59:17
+15:59:17.250 zone=b db=ok host=db-replica rows=50 checked 10:59:17
+15:59:17.475 zone=c db=ok host=db-replica rows=50 checked 10:59:17
+15:59:17.700 zone=a db=ok host=db-replica rows=51 checked 10:59:17
+15:59:17.925 zone=b db=ok host=db-replica rows=51 checked 10:59:17
+15:59:18.148 zone=c db=ok host=db-replica rows=51 checked 10:59:18
+15:59:18.369 zone=a db=ok host=db-replica rows=51 checked 10:59:18
+15:59:18.589 zone=b db=ok host=db-replica rows=52 checked 10:59:18
+15:59:18.811 zone=c db=ok host=db-replica rows=52 checked 10:59:18
+15:59:19.032 zone=a db=ok host=db-replica rows=52 checked 10:59:19
+15:59:19.254 zone=b db=ok host=db-replica rows=52 checked 10:59:19
+15:59:19.474 zone=c db=ok host=db-replica rows=52 checked 10:59:19
+15:59:19.696 zone=a db=ok host=db-replica rows=53 checked 10:59:19
+15:59:19.918 zone=b db=ok host=db-replica rows=53 checked 10:59:19
+15:59:20.140 zone=c db=ok host=db-replica rows=53 checked 10:59:20
+15:59:20.362 zone=a db=ok host=db-replica rows=53 checked 10:59:20
+15:59:20.582 zone=b db=ok host=db-replica rows=54 checked 10:59:20
+15:59:20.803 zone=c db=ok host=db-replica rows=54 checked 10:59:20
+15:59:21.025 zone=a db=ok host=db-replica rows=54 checked 10:59:21
+15:59:21.246 zone=b db=ok host=db-replica rows=54 checked 10:59:21
+15:59:21.466 zone=c db=ok host=db-replica rows=54 checked 10:59:21
+15:59:21.688 zone=a db=ok host=db-replica rows=55 checked 10:59:21
+15:59:21.908 zone=b db=ok host=db-replica rows=55 checked 10:59:21
+15:59:22.132 zone=c db=ok host=db-replica rows=55 checked 10:59:22
+15:59:22.352 zone=a db=ok host=db-replica rows=55 checked 10:59:22
+15:59:22.579 zone=b db=ok host=db-replica rows=56 checked 10:59:22
+15:59:22.798 zone=c db=ok host=db-replica rows=56 checked 10:59:22
+15:59:23.020 zone=a db=ok host=db-replica rows=56 checked 10:59:23
+15:59:23.243 zone=b db=ok host=db-replica rows=56 checked 10:59:23
+15:59:23.473 zone=c db=ok host=db-replica rows=56 checked 10:59:23
+15:59:23.700 zone=a db=ok host=db-replica rows=57 checked 10:59:23
+15:59:23.928 zone=b db=ok host=db-replica rows=57 checked 10:59:23
+15:59:24.149 zone=c db=ok host=db-replica rows=57 checked 10:59:24
+15:59:24.370 zone=a db=ok host=db-replica rows=57 checked 10:59:24
+15:59:24.594 zone=b db=ok host=db-replica rows=58 checked 10:59:24
+15:59:24.825 zone=c db=ok host=db-replica rows=58 checked 10:59:24
+15:59:25.048 zone=a db=ok host=db-replica rows=58 checked 10:59:25
+15:59:25.269 zone=b db=ok host=db-replica rows=58 checked 10:59:25
+15:59:25.493 zone=c db=ok host=db-replica rows=59 checked 10:59:25
+15:59:25.717 zone=a db=ok host=db-replica rows=59 checked 10:59:25
+15:59:25.938 zone=b db=ok host=db-replica rows=59 checked 10:59:25
+15:59:26.162 zone=c db=ok host=db-replica rows=59 checked 10:59:26
+15:59:26.383 zone=a db=ok host=db-replica rows=59 checked 10:59:26
+15:59:26.605 zone=b db=ok host=db-replica rows=60 checked 10:59:26
+15:59:26.834 zone=c db=ok host=db-replica rows=60 checked 10:59:26
+15:59:27.061 zone=a db=ok host=db-replica rows=60 checked 10:59:27
+15:59:27.286 zone=b db=ok host=db-replica rows=60 checked 10:59:27
+15:59:27.515 zone=c db=ok host=db-replica rows=61 checked 10:59:27
+15:59:27.740 zone=a db=ok host=db-replica rows=61 checked 10:59:27
+15:59:27.963 zone=b db=ok host=db-replica rows=61 checked 10:59:27
+15:59:28.189 zone=c db=ok host=db-replica rows=61 checked 10:59:28
+15:59:28.412 zone=a db=ok host=db-replica rows=61 checked 10:59:28
+15:59:28.634 zone=b db=ok host=db-replica rows=62 checked 10:59:28
+15:59:28.856 zone=c db=ok host=db-replica rows=62 checked 10:59:28
+15:59:29.078 zone=a db=ok host=db-replica rows=62 checked 10:59:29
+15:59:29.300 zone=b db=ok host=db-replica rows=62 checked 10:59:29
+15:59:29.521 zone=c db=ok host=db-replica rows=63 checked 10:59:29
+15:59:29.742 zone=a db=ok host=db-replica rows=63 checked 10:59:29
+15:59:29.965 zone=b db=ok host=db-replica rows=63 checked 10:59:29
+15:59:30.186 zone=c db=ok host=db-replica rows=63 checked 10:59:30
+---
+requests=182 failed=0 (first -, last -) db_down=15 (first 15:58:54.266, last 15:58:57.282)
