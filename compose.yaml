@@ -88,6 +88,22 @@ services:
     depends_on:
       db-primary: { condition: service_healthy }
 
+  # Task 4: pg_dump -Fc every 2 minutes, keep the last 5
+  backup:
+    image: postgres:16
+    entrypoint: ["bash", "/backup.sh"]
+    environment:
+      BACKUP_INTERVAL: "120"
+      BACKUP_KEEP: "5"
+    secrets: [postgres_password]
+    volumes:
+      - ./db/backup.sh:/backup.sh:ro
+      - ./config:/config:ro
+      - ./backups:/backups
+    depends_on:
+      db-primary: { condition: service_healthy }
+    restart: unless-stopped
+
 secrets:
   postgres_password:   { file: ./secrets/postgres_password.txt }
   app_db_password:     { file: ./secrets/app_db_password.txt }
