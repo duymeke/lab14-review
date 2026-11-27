@@ -1,0 +1,9 @@
+$ docker compose down -v
+ Network lab14ha_default Removed 
+ Volume lab14ha_primary-data Removed 
+ Volume lab14ha_replica-data Removed 
+$ docker image rm lab14ha-web
+Deleted: sha256:2c2785edf016b7386f359e97bddcf036e8e07a876548087d2cb72df5c99e0e8c
+$ rm -f compose.override.yaml .env
+$ docker ps -a --filter name=lab14ha
+CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES
