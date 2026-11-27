@@ -1,0 +1,18 @@
+EXPECTED: 0 failed requests (lb retries+redispatch), 0 db=DOWN; after kill a -> answers from b,c; after kill b -> only c
+15:56:53.034 $ docker compose kill web-a
+ Container lab14ha-web-a-1 Killed 
+15:57:01.231 $ docker compose kill web-b
+ Container lab14ha-web-b-1 Killed 
+$ docker compose ps --format "{{.Service}} {{.State}}" | grep web
+web-a exited
+web-b exited
+web-c running
+## watch.sh
+requests=108 failed=0 (first -, last -) db_down=0 (first -, last -)
+after kill a  zone=b 11
+after kill a  zone=c 12
+after kill b  zone=c 62
+before kill a zone=a 8
+before kill a zone=b 8
+before kill a zone=c 7
+MEASURED: 0 failed of 108, 0 db=DOWN, 0 s outage; zone c alone carried the load after both kills
